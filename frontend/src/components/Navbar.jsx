@@ -1,7 +1,7 @@
-import React from 'react';
-import { Link } from 'react-router-dom';
-import { useAuth } from '../context/AuthContext';
-import { LayoutDashboard, LogOut, Sparkles } from 'lucide-react';
+import React from "react";
+import { Link } from "react-router-dom";
+import { useAuth } from "../context/AuthContext";
+import { LayoutDashboard, LogOut, Sparkles } from "lucide-react";
 
 const Navbar = () => {
   const { user, logout } = useAuth();
@@ -45,10 +45,7 @@ const Navbar = () => {
                 >
                   Login
                 </Link>
-                <Link
-                  to="/register"
-                  className="btn-primary"
-                >
+                <Link to="/register" className="btn-primary">
                   Sign Up
                 </Link>
               </>

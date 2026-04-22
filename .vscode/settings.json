@@ -1,9 +1,0 @@
-{
-  "css.lint.unknownAtRules": "ignore",
-  "tailwindCSS.experimental.classRegex": [
-    ["@apply\\s+([^;]+)", "([^\\s]+)"]
-  ],
-  "tailwindCSS.includeLanguages": {
-    "plaintext": "css"
-  }
-}

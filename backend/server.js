@@ -25,4 +25,5 @@ app.use('/api/summary', summaryRoutes);
 const PORT = process.env.PORT || 5000;
 app.listen(PORT, () => {
   console.log(`Server running on port ${PORT}`);
+  console.log("API KEY:", process.env.GEMINI_API_KEY);
 });
